@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - changeSet:
+      id: Remove Unnecessary Lost And Found Columns
+      author: Narmin Jafarova
+      changes:
+        - dropColumn:
+            tableName: lost_and_found
+            columnName: found_location
+
+        - dropColumn:
+            tableName: lost_and_found
+            columnName: claimed_by
+
+        - dropColumn:
+            tableName: lost_and_found
+            columnName: claimed_date

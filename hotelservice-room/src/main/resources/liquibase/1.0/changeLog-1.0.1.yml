@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: Insert Mock Room Data
+      author: Narmin Jafarova
+      changes:
+        - sql:
+            sql: |
+              INSERT INTO hotel_rooms
+              (room_number, room_type, price_per_night, capacity, floor, room_status)
+              VALUES
+              ('101', 'SINGLE', 80.00, 1, 1, 'AVAILABLE'),
+              ('102', 'DOUBLE', 120.00, 2, 1, 'OCCUPIED'),
+              ('103', 'SINGLE', 85.00, 1, 1, 'MAINTENANCE'),
+              ('104', 'DOUBLE', 125.00, 2, 1, 'AVAILABLE'),
+              ('201', 'DELUXE', 180.00, 2, 2, 'AVAILABLE'),
+              ('202', 'DOUBLE', 130.00, 2, 2, 'OCCUPIED'),
+              ('203', 'FAMILY', 200.00, 4, 2, 'AVAILABLE'),
+              ('204', 'DELUXE', 190.00, 2, 2, 'MAINTENANCE'),
+              ('301', 'SUITE', 300.00, 3, 3, 'AVAILABLE'),
+              ('302', 'FAMILY', 220.00, 4, 3, 'OCCUPIED'),
+              ('303', 'SUITE', 350.00, 4, 3, 'MAINTENANCE'),
+              ('304', 'DELUXE', 195.00, 2, 3, 'AVAILABLE'),
+              ('401', 'SUITE', 400.00, 4, 4, 'AVAILABLE'),
+              ('402', 'FAMILY', 250.00, 5, 4, 'OCCUPIED'),
+              ('403', 'DELUXE', 210.00, 2, 4, 'AVAILABLE');
