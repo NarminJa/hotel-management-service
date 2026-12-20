@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: Add Found By Column
+      author: Narmin Jafarova
+      changes:
+        - addColumn:
+            tableName: lost_and_found
+            columns:
+              - column:
+                  name: found_by
+                  type: VARCHAR(100)

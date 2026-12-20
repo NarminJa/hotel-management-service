@@ -1,0 +1,53 @@
+databaseChangeLog:
+  - changeSet:
+      id: Create Hotel Rooms Table
+      author: Narmin Jafarova
+      changes:
+        - createTable:
+            tableName: hotel_rooms
+            columns:
+              - column:
+                  name: room_id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: room_number
+                  type: VARCHAR(20)
+                  constraints:
+                    nullable: false
+                    unique: true
+
+              - column:
+                  name: room_type
+                  type: VARCHAR(50)
+                  constraints:
+                    nullable: false
+
+              - column:
+                  name: price_per_night
+                  type: DOUBLE PRECISION
+                  constraints:
+                    nullable: false
+
+              - column:
+                  name: capacity
+                  type: INT
+                  constraints:
+                    nullable: false
+
+              - column:
+                  name: floor
+                  type: INT
+                  constraints:
+                    nullable: false
+
+              - column:
+                  name: room_status
+                  type: VARCHAR(30)
+                  defaultValue: AVAILABLE
+                  constraints:
+                    nullable: false

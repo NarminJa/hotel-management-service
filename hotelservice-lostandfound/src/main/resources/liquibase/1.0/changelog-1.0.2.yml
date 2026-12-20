@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: Make Found Location Nullable
+      author: Narmin Jafarova
+      changes:
+        - dropNotNullConstraint:
+            tableName: lost_and_found
+            columnName: found_location
+            columnDataType: VARCHAR(150)
